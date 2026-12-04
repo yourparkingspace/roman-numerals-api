@@ -1,6 +1,7 @@
 /public/storage
 /storage/*.key
 /vendor
+/node_modules
 /.idea
 /.vscode
 .env
